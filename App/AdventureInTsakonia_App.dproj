@@ -185,7 +185,7 @@
         <Icon_MainIcon>$(BDS)\bin\delphi_PROJECTICON.ico</Icon_MainIcon>
         <Icns_MainIcns>$(BDS)\bin\delphi_PROJECTICNS.icns</Icns_MainIcns>
         <SanitizedProjectName>AdventureInTsakonia_App</SanitizedProjectName>
-        <DCC_UnitSearchPath>modules\.dcu;modules;modules\github_com_birbilis_object-debugger-for-firemonkey\DemoDesktop;modules\github_com_birbilis_object-debugger-for-firemonkey\DemoMobile;modules\github_com_birbilis_object-debugger-for-firemonkey;modules\github_com_birbilis_object-debugger-for-firemonkey\Test;modules\github_com_zoomicon_readcom_core_delphi\Demo;modules\github_com_zoomicon_readcom_core_delphi\Demo\Views\Dialogs;modules\github_com_zoomicon_readcom_core_delphi;modules\github_com_zoomicon_readcom_core_delphi\Source\App;modules\github_com_zoomicon_readcom_core_delphi\Source\Factories;modules\github_com_zoomicon_readcom_core_delphi\Source\Models;modules\github_com_zoomicon_readcom_core_delphi\Source;modules\github_com_zoomicon_readcom_core_delphi\Source\Registration;modules\github_com_zoomicon_readcom_core_delphi\Source\Resources;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\Dialogs;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\Options;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\Prompts;modules\github_com_zoomicon_readcom_core_delphi\Source\Views;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\StoryItems;modules\github_com_zoomicon_zoomicon_generics_delphi\Source\Collections;modules\github_com_zoomicon_zoomicon_generics_delphi\Source\Factories;modules\github_com_zoomicon_zoomicon_generics_delphi\Source\Functors;modules\github_com_zoomicon_zoomicon_generics_delphi\Source;modules\github_com_zoomicon_zoomicon_generics_delphi\Test;modules\github_com_zoomicon_zoomicon_helpers_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_helpers_rtl_delphi\Source;modules\github_com_zoomicon_zoomicon_introspection_fmx_delphi\Demo;modules\github_com_zoomicon_zoomicon_introspection_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_manipulation_fmx_delphi\Source\Registration;modules\github_com_zoomicon_zoomicon_manipulation_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_media_fmx_delphi\Demo;modules\github_com_zoomicon_zoomicon_media_fmx_delphi\Demo\Views;modules\github_com_zoomicon_zoomicon_media_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_zui_fmx_delphi\Demo;modules\github_com_zoomicon_zoomicon_zui_fmx_delphi\Source;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_UnitSearchPath>modules\.dcp;modules\.dcu;modules;modules\github_com_birbilis_object-debugger-for-firemonkey\DemoDesktop;modules\github_com_birbilis_object-debugger-for-firemonkey\DemoMobile;modules\github_com_birbilis_object-debugger-for-firemonkey;modules\github_com_birbilis_object-debugger-for-firemonkey\Test;modules\github_com_zoomicon_readcom_core_delphi\Demo;modules\github_com_zoomicon_readcom_core_delphi\Demo\Views\Dialogs;modules\github_com_zoomicon_readcom_core_delphi;modules\github_com_zoomicon_readcom_core_delphi\Source\App;modules\github_com_zoomicon_readcom_core_delphi\Source\Factories;modules\github_com_zoomicon_readcom_core_delphi\Source\Models;modules\github_com_zoomicon_readcom_core_delphi\Source;modules\github_com_zoomicon_readcom_core_delphi\Source\Registration;modules\github_com_zoomicon_readcom_core_delphi\Source\Resources;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\Dialogs;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\Options;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\Prompts;modules\github_com_zoomicon_readcom_core_delphi\Source\Views;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\StoryItems;modules\github_com_zoomicon_zoomicon_generics_delphi\Source\Collections;modules\github_com_zoomicon_zoomicon_generics_delphi\Source\Factories;modules\github_com_zoomicon_zoomicon_generics_delphi\Source\Functors;modules\github_com_zoomicon_zoomicon_generics_delphi\Source;modules\github_com_zoomicon_zoomicon_generics_delphi\Test;modules\github_com_zoomicon_zoomicon_helpers_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_helpers_rtl_delphi\Source;modules\github_com_zoomicon_zoomicon_introspection_fmx_delphi\Demo;modules\github_com_zoomicon_zoomicon_introspection_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_manipulation_fmx_delphi\Source\Registration;modules\github_com_zoomicon_zoomicon_manipulation_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_media_fmx_delphi\Demo;modules\github_com_zoomicon_zoomicon_media_fmx_delphi\Demo\Views;modules\github_com_zoomicon_zoomicon_media_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_zui_fmx_delphi\Demo;modules\github_com_zoomicon_zoomicon_zui_fmx_delphi\Source;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
         <DCC_Define>SKIA;$(DCC_Define)</DCC_Define>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Base_Android)'!=''">
@@ -591,8 +591,8 @@
         <VerInfo_MinorVer>4</VerInfo_MinorVer>
         <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=AdventureInTsakonia App (32-bit Release);FileVersion=1.4.0.0;InternalName=AdventureInTsakonia_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.AdventureInTsakonia.app;ProductName=AdventureInTsakonia;ProductVersion=1.4.0.0;Comments=</VerInfo_Keys>
         <PF_UWPPublisher>CN=E1504C07-F970-414E-A706-87A64B47C12B</PF_UWPPublisher>
-        <PF_UWPPackageName>17029Zoomicon.AdventureInTsakonia</PF_UWPPackageName>
-        <PF_UWPPackageDisplayName>AdventureInTsakonia</PF_UWPPackageDisplayName>
+        <PF_UWPPackageName>17029Zoomicon.AdventureinTsakonia</PF_UWPPackageName>
+        <PF_UWPPackageDisplayName>Adventure in Tsakonia</PF_UWPPackageDisplayName>
         <PF_UWPPublisherDisplayName>Zoomicon</PF_UWPPublisherDisplayName>
         <PF_UWPDistributionType>Store</PF_UWPDistributionType>
         <VerInfo_PreRelease>true</VerInfo_PreRelease>
@@ -606,15 +606,15 @@
         <VerInfo_Locale>1033</VerInfo_Locale>
         <VerInfo_MinorVer>4</VerInfo_MinorVer>
         <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=AdventureInTsakonia App (64-bit Release);FileVersion=1.4.0.0;InternalName=AdventureInTsakonia_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.AdventureInTsakonia.app;ProductName=AdventureInTsakonia;ProductVersion=1.4.0.0;Comments=</VerInfo_Keys>
-        <BT_BuildType>AppStore</BT_BuildType>
         <VerInfo_PreRelease>true</VerInfo_PreRelease>
         <PF_UWPPublisher>CN=E1504C07-F970-414E-A706-87A64B47C12B</PF_UWPPublisher>
-        <PF_UWPPackageName>17029Zoomicon.AdventureInTsakonia</PF_UWPPackageName>
-        <PF_UWPPackageDisplayName>AdventureInTsakonia</PF_UWPPackageDisplayName>
+        <PF_UWPPackageName>17029Zoomicon.AdventureinTsakonia</PF_UWPPackageName>
+        <PF_UWPPackageDisplayName>Adventure in Tsakonia</PF_UWPPackageDisplayName>
         <Icon_MainIcon>$(ProjectName).Artwork\Windows\AppIcon.ico</Icon_MainIcon>
         <PF_UWPPublisherDisplayName>Zoomicon</PF_UWPPublisherDisplayName>
         <Icns_MainIcns>$(ProjectName).Artwork\Windows\AppIcon.icns</Icns_MainIcns>
         <PF_UWPDistributionType>Store</PF_UWPDistributionType>
+        <BT_BuildType>AppStore</BT_BuildType>
     </PropertyGroup>
     <ItemGroup>
         <DelphiCompile Include="$(MainSource)">
@@ -1104,6 +1104,30 @@
                 <DeployFile LocalName="$(ProjectName).Artwork\Android\FM_VectorizedSplashV31Dark.xml" Configuration="Release" Class="Android_VectorizedSplashV31Dark">
                     <Platform Name="Android64">
                         <RemoteName>splash_vector.xml</RemoteName>
+                        <Overwrite>true</Overwrite>
+                    </Platform>
+                </DeployFile>
+                <DeployFile LocalName="$(ProjectName).Artwork\Windows\Uwp_150.png" Configuration="Release" Class="UWP_DelphiLogo150">
+                    <Platform Name="Win32">
+                        <RemoteName>Logo150x150.png</RemoteName>
+                        <Overwrite>true</Overwrite>
+                    </Platform>
+                </DeployFile>
+                <DeployFile LocalName="$(ProjectName).Artwork\Windows\Uwp_150.png" Configuration="Release" Class="UWP_DelphiLogo150">
+                    <Platform Name="Win64">
+                        <RemoteName>Logo150x150.png</RemoteName>
+                        <Overwrite>true</Overwrite>
+                    </Platform>
+                </DeployFile>
+                <DeployFile LocalName="$(ProjectName).Artwork\Windows\Uwp_44.png" Configuration="Release" Class="UWP_DelphiLogo44">
+                    <Platform Name="Win32">
+                        <RemoteName>Logo44x44.png</RemoteName>
+                        <Overwrite>true</Overwrite>
+                    </Platform>
+                </DeployFile>
+                <DeployFile LocalName="$(ProjectName).Artwork\Windows\Uwp_44.png" Configuration="Release" Class="UWP_DelphiLogo44">
+                    <Platform Name="Win64">
+                        <RemoteName>Logo44x44.png</RemoteName>
                         <Overwrite>true</Overwrite>
                     </Platform>
                 </DeployFile>
@@ -1875,18 +1899,6 @@
                         <Overwrite>true</Overwrite>
                     </Platform>
                 </DeployFile>
-                <DeployFile LocalName="AdventureInTsakonia_App.Artwork\Windows\Uwp_150.png" Configuration="Release" Class="UWP_DelphiLogo150">
-                    <Platform Name="Win32">
-                        <RemoteName>Logo150x150.png</RemoteName>
-                        <Overwrite>true</Overwrite>
-                    </Platform>
-                </DeployFile>
-                <DeployFile LocalName="AdventureInTsakonia_App.Artwork\Windows\Uwp_150.png" Configuration="Release" Class="UWP_DelphiLogo150">
-                    <Platform Name="Win64">
-                        <RemoteName>Logo150x150.png</RemoteName>
-                        <Overwrite>true</Overwrite>
-                    </Platform>
-                </DeployFile>
                 <DeployFile LocalName="AdventureInTsakonia_App.Artwork\Windows\Uwp_44.png" Configuration="Debug" Class="UWP_DelphiLogo44">
                     <Platform Name="Win32">
                         <RemoteDir>Assets\</RemoteDir>
@@ -1897,18 +1909,6 @@
                 <DeployFile LocalName="AdventureInTsakonia_App.Artwork\Windows\Uwp_44.png" Configuration="Debug" Class="UWP_DelphiLogo44">
                     <Platform Name="Win64">
                         <RemoteDir>Assets\</RemoteDir>
-                        <RemoteName>Logo44x44.png</RemoteName>
-                        <Overwrite>true</Overwrite>
-                    </Platform>
-                </DeployFile>
-                <DeployFile LocalName="AdventureInTsakonia_App.Artwork\Windows\Uwp_44.png" Configuration="Release" Class="UWP_DelphiLogo44">
-                    <Platform Name="Win32">
-                        <RemoteName>Logo44x44.png</RemoteName>
-                        <Overwrite>true</Overwrite>
-                    </Platform>
-                </DeployFile>
-                <DeployFile LocalName="AdventureInTsakonia_App.Artwork\Windows\Uwp_44.png" Configuration="Release" Class="UWP_DelphiLogo44">
-                    <Platform Name="Win64">
                         <RemoteName>Logo44x44.png</RemoteName>
                         <Overwrite>true</Overwrite>
                     </Platform>
