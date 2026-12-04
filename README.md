@@ -12,3 +12,9 @@ Get in touch with the region's language, history and culture through a dialogue-
 * Android 5+
 * iOS 10+
 * MacOS-X 11+
+
+## Screenshots
+
+![](https://github.com/Zoomicon/AdventureInTsakonia_Gallery/blob/main/Gallery/Assets/Images/Screenshots/Windows/Home.png)
+
+[more...](https://github.com/Zoomicon/AdventureInTsakonia_App/wiki/Screenshots)
