@@ -18,3 +18,7 @@ Get in touch with the region's language, history and culture through a dialogue-
 ![](https://github.com/Zoomicon/AdventureInTsakonia_Gallery/blob/main/Gallery/Assets/Images/Screenshots/Windows/Home.png)
 
 [more...](https://github.com/Zoomicon/AdventureInTsakonia_App/wiki/Screenshots)
+
+## Content
+
+The game engine pulls content dynamically from the game's [gallery](https://github.com/Zoomicon/AdventureInTsakonia_Gallery) repository
