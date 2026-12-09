@@ -7,7 +7,7 @@ Get in touch with the region's language, history and culture through a dialogue-
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE.txt)
 [![Engine](https://img.shields.io/badge/Uses-READCOM.Core-blue)](https://github.com/Zoomicon/READCOM.Core.Delphi)
 
-## Supported Platforms
+## Availability
 * Windows 7+
 * Android 5+
 * iOS 10+
