@@ -22,3 +22,9 @@ Get in touch with the region's language, history and culture through a dialogue-
 ## Content
 
 The game engine pulls content dynamically from the game's [gallery](https://github.com/Zoomicon/AdventureInTsakonia_Gallery) repository
+
+## Support
+
+You can report issues and provide suggestions for enhancement at:
+
+https://github.com/Zoomicon/AdventureInTsakonia_App/issues
